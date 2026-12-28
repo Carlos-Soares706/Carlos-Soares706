@@ -18,4 +18,4 @@ Redes, Windows, Linux, análise de logs, Python, JavaScript, SQL e Git
 - [ml-saude-diabetes](https://github.com/Carlos-Soares706/ml-saude-diabetes): trabalho da disciplina de Machine Learning Aplicado à Saúde, em Python
 
 ## Contato
-[LinkedIn](https://www.linkedin.com/in/carlos-soaresdev) · carlos.soares.dev@gmail.com
+[LinkedIn](https://www.linkedin.com/in/carlos-soares-dev) · carlos.soares.dev@gmail.com
