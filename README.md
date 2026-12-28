@@ -2,8 +2,6 @@
 
 **Segurança da Informação | SOC e Blue Team** · Recife, PE
 
-Procuro vaga remota em SOC, com interesse no turno da noite.
-
 ## Sobre mim
 - Pós-graduação em Cybersecurity na CESAR School (conclusão prevista para 2027)
 - Formado em Análise e Desenvolvimento de Sistemas (Senac PE)
